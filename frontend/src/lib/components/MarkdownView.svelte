@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Mermaid from '$lib/components/Mermaid.svelte';
-	import type { Block } from '$lib/markdown';
+	import Mermaid from '#lib/components/Mermaid.svelte';
+	import type { Block } from '#lib/markdown.ts';
 
 	export type ArtifactHit = {
 		kind: 'mark' | 'del';

@@ -1,7 +1,7 @@
 <script lang="ts">
+	import { api, type ProjectInfo } from '#lib/api.ts';
+	import Wordmark from '#lib/components/Wordmark.svelte';
 	import { resolve } from '$app/paths';
-	import { api, type ProjectInfo } from '$lib/api';
-	import Wordmark from '$lib/components/Wordmark.svelte';
 
 	let projects = $state<ProjectInfo[] | null>(null);
 	let error = $state<string | null>(null);

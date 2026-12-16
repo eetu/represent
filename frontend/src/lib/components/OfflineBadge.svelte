@@ -1,7 +1,7 @@
 <script lang="ts">
 	// Quiet fixed pill, visible only when something is off: serving the local
 	// copy, and/or edits queued for the backend's return.
-	import { netState } from '$lib/offline.svelte';
+	import { netState } from '#lib/offline.svelte.ts';
 </script>
 
 {#if netState.offline || netState.pending > 0}
