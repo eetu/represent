@@ -20,22 +20,22 @@
 	},
 	"dependencies": {
 		"dompurify": "^3.5.1",
-		"marked": "^18.4.0",
+		"marked": "^18.4.1",
 		"mermaid": "^12.4.1"
 	},
 	"devDependencies": {
 		"@anarkisti/eslint-config": "^1.1.0",
 		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.1.1",
+		"@sveltejs/kit": "^3.5.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@types/node": "^26",
 		"eslint": "^10.16.0",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"prettier-plugin-svelte": "^4.2.0",
-		"svelte": "^5.60.0",
+		"svelte": "^5.60.2",
 		"svelte-check": "^4.7.9",
 		"typescript": "^6.0.2",
-		"vite": "^8.4.1"
+		"vite": "^8.4.2"
 	},
 	"packageManager": "yarn@4.16.0"
 }
