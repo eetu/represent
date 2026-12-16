@@ -1,13 +1,10 @@
 <script lang="ts">
 	import { fly } from 'svelte/transition';
 
-	import { goto } from '$app/navigation';
-	import { resolve } from '$app/paths';
-	import { page } from '$app/state';
-	import { api, type FileInfo } from '$lib/api';
-	import MarkdownView, { type ArtifactHit } from '$lib/components/MarkdownView.svelte';
-	import SelectionToolbar from '$lib/components/SelectionToolbar.svelte';
-	import TimerBar from '$lib/components/TimerBar.svelte';
+	import { api, type FileInfo } from '#lib/api.ts';
+	import MarkdownView, { type ArtifactHit } from '#lib/components/MarkdownView.svelte';
+	import SelectionToolbar from '#lib/components/SelectionToolbar.svelte';
+	import TimerBar from '#lib/components/TimerBar.svelte';
 	import {
 		findInBlock,
 		getNoteText,
@@ -18,7 +15,10 @@
 		replaceNote,
 		toggleWrap,
 		unwrapArtifact
-	} from '$lib/markdown';
+	} from '#lib/markdown.ts';
+	import { goto } from '$app/navigation';
+	import { resolve } from '$app/paths';
+	import { page } from '$app/state';
 
 	const project = $derived(page.params.project ?? '');
 	const file = $derived(page.params.file ?? '');
@@ -343,8 +343,9 @@
 			<span class="pos">{idx === -1 ? '' : `${idx + 1} / ${files.length}`}</span>
 			{#if mode === 'source'}
 				<button class="btn" onclick={() => (mode = 'read')}>cancel</button>
-				<button class="btn primary" disabled={saving} onclick={() => void saveSource()}>save</button
-				>
+				<button class="btn primary" disabled={saving} onclick={() => void saveSource()}>
+					save
+				</button>
 			{:else}
 				<button class="btn" onclick={enterSource}>source</button>
 				<button class="btn primary" onclick={() => (mode = 'demo')}>demo</button>

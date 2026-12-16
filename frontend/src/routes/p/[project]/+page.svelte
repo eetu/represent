@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { flip } from 'svelte/animate';
 
+	import { api, type FileInfo } from '#lib/api.ts';
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import { api, type FileInfo } from '$lib/api';
 
 	const project = $derived(page.params.project ?? '');
 
@@ -229,9 +229,9 @@
 					animate:flip={{ duration: 150 }}
 				>
 					{#if (display ?? []).length > 1}
-						<button class="handle" title="drag to reorder" onpointerdown={(e) => startDrag(e, i)}
-							>≡</button
-						>
+						<button class="handle" title="drag to reorder" onpointerdown={(e) => startDrag(e, i)}>
+							≡
+						</button>
 					{/if}
 					{#if renaming === f.name}
 						<span class="renamer">

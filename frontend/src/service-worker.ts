@@ -10,13 +10,14 @@
 // fallback lives in the api layer (localStorage), which also owns the
 // queued-edit story.
 
-import { build, files, version } from '$service-worker';
+import { version } from '$app/env';
+import { assets, immutable } from '$app/manifest';
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 
 const CACHE = `represent-${version}`;
 // '/' is the SPA shell (the backend serves index.html for it).
-const ASSETS = [...build, ...files, '/'];
+const ASSETS = [...immutable, ...assets].map(({ path }) => `/${path}`).concat('/');
 
 sw.addEventListener('install', (event) => {
 	event.waitUntil(
