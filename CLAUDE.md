@@ -15,6 +15,7 @@ frontend/        Svelte 5 + SvelteKit (adapter-static), marked + DOMPurify
 e2e/             spawned-binary integration tests (temp SQLite, real HTTP)
 .claude/skills/  represent-design skill (glyph, wordmark, voice)
 Dockerfile       multi-stage: node build + Rust cross-compile (arm64) → scratch
+docs/            self-hosting guide (settings, sign-in, backup), HTTP API
 SECURITY.md      auth trust model, name allowlist, sanitize/CSP notes
 ```
 
@@ -28,10 +29,11 @@ Cargo workspace = `backend` + `e2e`.
   identity (`/auth/login?username=alice` mints arbitrary dev sessions).
   Every identity resolves to a `profile` row (sub → email backfill →
   create); all queries key off `profile_id`. `/status` stays unauth.
-- **SQLite is the database** (`REPRESENT_DB_PATH`, one file to back up/move):
+- **SQLite is the database** (`REPRESENT_DB_PATH`; WAL mode, so a copy needs the
+  `-wal` file too or `.backup`):
   `profile → projects → documents` with content TEXT + `position` for demo
   order (fresh uploads get max+1). House Db wrapper: one
-  `Arc<Mutex<Connection>>`, WAL, idempotent boot migrations. Names still
+  `Arc<Mutex<Connection>>`, idempotent boot migrations. Names still
   pass the allowlist (`store::valid_name`) — they reach headers/zip entries.
   `REPRESENT_IMPORT_DIR`+`_EMAIL` one-shot-import the legacy flat-file
   layout at boot (existing projects skipped).
@@ -63,8 +65,8 @@ Cargo workspace = `backend` + `e2e`.
 - Frontend dev `:5173`: `cd frontend && yarn install && yarn dev`; Vite
   proxies `/api` + `/status` to `:3008`. `yarn validate` = typecheck + lint +
   format.
-- e2e: `cargo test -p represent-e2e -- --ignored` (builds the binary first:
-  `cargo build -p represent-backend`).
+- Backend unit tests: `cargo test --workspace`. e2e:
+  `cargo build -p represent-backend`, then `cargo test -p represent-e2e -- --ignored`.
 - Key env: `REPRESENT_BIND`, `REPRESENT_DB_PATH`, `STATIC_DIR`, `DEV_AUTH`,
   `SESSION_KEY`, `OIDC_*`, `REPRESENT_IMPORT_DIR`/`_EMAIL`. See
   `backend/src/config.rs`.
@@ -73,7 +75,6 @@ Cargo workspace = `backend` + `e2e`.
 ## Roadmap (v2 — don't build prematurely)
 
 - Desktop WYSIWYG edit mode (the current `source` textarea is the v1 stopgap).
-- File rename/reorder UI.
 
 Out of scope: non-markdown file types, sharing projects between profiles.
 If a feature crosses into those, raise it before implementing.
