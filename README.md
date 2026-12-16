@@ -1,93 +1,82 @@
 # represent
 
-**Markdown demo scripts — viewed, timed, and patched at the table.** Write the
-script elsewhere, copy the `.md` files in, and run the demo from a phone:
-swipe through the files in order, watch the per-file countdown, and when the
-plan changes five minutes before the talk, highlight, strike through, or drop
-a note straight into the script. Sibling in the homebrew family.
+Read, time and edit markdown demo scripts from your phone. Write the script in
+any editor and upload its `.md` files. At the table, swipe through them in order
+while each one counts down its time. When the plan changes five minutes before
+the talk, highlight a line, strike one out or add a note in the script itself.
 
-A single Rust (axum) binary that embeds a SvelteKit SPA, ships as one arm64
-container to `ghcr.io/eetu/represent`, and is deployed onto the Pi by
-[`../raspi`](../raspi). Multi-user: identities come from an own OIDC login
-(kanidm), oauth2-proxy forward-auth headers, or `DEV_AUTH` — each resolves to
-a profile that owns its projects. All durable state is **one SQLite file**
-(projects + documents as rows), so backup and moving the installation is
-copying one file.
+## Give a demo
 
-## How it works
+A project holds the files of one demo. Drag them into the order you will show
+them in, and start the demo from the first one. Swipe or press ← and → to move
+between files. The screen stays on until you are done.
 
-- **Projects** own **documents** — plain markdown rows in SQLite, keeping
-  whatever names they arrived with. The running order is a `position`
-  column — drag rows in the project view to set it; fresh uploads land at
-  the end. A legacy flat-file data dir imports once at boot via
-  `REPRESENT_IMPORT_DIR` + `REPRESENT_IMPORT_EMAIL`.
-- **Demo mode**: chrome collapses to a timer bar + position; swipe left/right
-  (or ←/→) between files; the screen stays awake (wake lock). The timer comes
-  from the file's own frontmatter and never auto-advances:
+To give a file a time, start it with a short header:
 
-  ```markdown
-  ---
-  title: kickoff
-  timer: 1:30
-  ---
+```markdown
+---
+title: Kickoff
+timer: 1:30
+---
 
-  # the new dashboard
-  …
-  ```
+# The new dashboard
 
-- **Quick edit** (read mode): select text → `mark` / `strike` / `note`.
-  Highlights are written as `==text==`, strikes as `~~text~~`, notes as a
-  `> **note:**` blockquote after the paragraph — plain markdown, so the files
-  survive a round-trip through any other tool. Undo: notes carry a `✕`;
-  tapping a highlight/strike pops a floating round `✕` above it (hover
-  outlines it on desktop) — absolutely positioned, so the text never shifts.
-- **Offline**: opening any file syncs the whole project into a local copy
-  (localStorage) and a service worker caches the app shell — if the backend
-  vanishes mid-talk, the demo keeps running on the local copy and edits are
-  queued and flushed when it returns.
-- **Source mode**: a raw textarea for structural last-minute surgery. (A real
-  desktop WYSIWYG editor is v2.)
-- **In/out**: `upload` PUTs local `.md` files into a project; `bundle`
-  downloads the project as a zip with all edits applied.
-
-## Layout
-
-```
-backend/    Rust axum service — SQLite store (profiles/projects/documents),
-            OIDC + session auth, name allowlist, CSP, zip bundles, SPA serving.
-frontend/   SvelteKit SPA (adapter-static, runes), marked + DOMPurify,
-            halo-design tokens.
-e2e/        Spawned-binary integration harness (temp SQLite, real HTTP).
-Dockerfile  Multi-stage xx cross-compile → scratch.
+…
 ```
 
-## Endpoints
+The timer counts down from a minute and a half. It never turns the page for you.
 
-| Route | Auth | Purpose |
-|---|---|---|
-| `GET /status` | none | Liveness: `{service, version, db_healthy, project_count, oidc_healthy}` |
-| `GET /auth/login`, `/auth/callback`, `POST /auth/logout` | none | OIDC (or DEV_AUTH) session flow |
-| `GET /api/me` | session | `{email}` of the logged-in profile |
-| `GET/POST /api/projects` | session | List / create the profile's projects |
-| `DELETE /api/projects/{p}` | session | Delete a project |
-| `GET /api/projects/{p}/files` | session | List files (demo order) |
-| `GET/PUT/DELETE /api/projects/{p}/files/{f}` | session | Read / upsert / delete one file |
-| `POST /api/projects/{p}/files/{f}/rename` | session | Rename a file (keeps its order slot) |
-| `POST /api/projects/{p}/reorder` | session | Persist a new demo order (names untouched) |
-| `GET /api/projects/{p}/bundle` | session | Zip download of the project |
+## Change the script at the table
 
-"session" = any of: signed OIDC session cookie, oauth2-proxy forward-auth
-headers, or the DEV_AUTH synthetic identity.
+Select some text and choose `mark`, `strike` or `note`. The change is saved in
+the file as plain markdown, so the script still opens in other tools:
 
-## Development
+```markdown
+Show the ==new chart== first, and skip ~~the settings page~~.
+
+> **note:** ask about the old report
+```
+
+Tap a highlight or a strike and a ✕ appears that removes it. A note always shows
+its own. For bigger changes, `source` opens the file as text. `bundle` downloads
+the whole project as a zip with your changes in it.
+
+## When the connection drops
+
+Opening a file copies its whole project to the phone. If the server goes away in
+the middle of a talk, the demo carries on from that copy. Changes to the text
+wait on the phone and are sent when the server is back.
+
+## Run it
+
+Try it on your own machine, without signing in:
+
+```sh
+docker run --tmpfs /data -p 127.0.0.1:3008:3008 -e DEV_AUTH=1 ghcr.io/eetu/represent:main
+```
+
+Then open http://localhost:3008. What you add is gone when the container stops,
+and `DEV_AUTH=1` lets in anyone who can reach the port.
+
+The image is for arm64, such as a Raspberry Pi or an Apple silicon Mac.
+Elsewhere, clone this repository and build it with `docker build -t represent .`
+first.
+
+- [Self-hosting](docs/self-hosting.md) covers keeping the data, signing in and
+  HTTPS. Read it before anyone else can reach the server.
+- [HTTP API](docs/api.md) lists the server's routes.
+- [SECURITY.md](SECURITY.md) explains who is trusted with what.
+
+## Develop
+
+You need Rust, [bacon](https://dystroy.org/bacon/), Node (the version is in
+[`frontend/.node-version`](frontend/.node-version)) and Yarn.
 
 ```sh
 ./install-hooks.sh                            # once
-cd backend && cp .env.example .env && bacon   # backend on :3008 (DEV_AUTH=1,
-                                              #   data in ../data), restarts on change
-cd frontend && yarn install && yarn dev       # SPA on :5173, /api proxied
+cd backend && cp .env.example .env && bacon   # the server on :3008, without sign-in
+cd frontend && yarn install && yarn dev       # the app on http://localhost:5173
 ```
 
-Tests: `cargo test --workspace` (unit) and
-`cargo build -p represent-backend && cargo test -p represent-e2e -- --ignored`
-(integration). Frontend: `yarn validate`.
+[CLAUDE.md](CLAUDE.md) describes how the code is organised and how to run the
+tests.
