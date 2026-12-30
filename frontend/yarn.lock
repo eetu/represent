@@ -454,10 +454,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oxc-project/types@npm:0.161.0, @oxc-project/types@npm:=0.161.0":
-  version: 0.161.0
-  resolution: "@oxc-project/types@npm:0.161.0"
-  checksum: 10/d43ae5912679f13ebdccc38c1737241a15b8c7d4d47744d6b918c5aabfb2f9da0a78760f83f5dbc658cd72a6b5eac0a7b491a44da1078a565529b69346d88991
+"@oxc-project/types@npm:0.164.0, @oxc-project/types@npm:=0.164.0":
+  version: 0.164.0
+  resolution: "@oxc-project/types@npm:0.164.0"
+  checksum: 10/9a9b4c8812899a38080a6bfa0d61522c1960f24437001f6b98f64338a07d5d5e6d34f0ce0132c7c7470df80e9a063b3337f21ce85ae1886257e69f7801625dbd
   languageName: node
   linkType: hard
 
@@ -468,116 +468,116 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rolldown/binding-android-arm-eabi@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-android-arm-eabi@npm:1.4.0"
+"@rolldown/binding-android-arm-eabi@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-android-arm-eabi@npm:1.6.0"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@rolldown/binding-android-arm64@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-android-arm64@npm:1.4.0"
+"@rolldown/binding-android-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-android-arm64@npm:1.6.0"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-darwin-arm64@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-darwin-arm64@npm:1.4.0"
+"@rolldown/binding-darwin-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-darwin-arm64@npm:1.6.0"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-darwin-x64@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-darwin-x64@npm:1.4.0"
+"@rolldown/binding-darwin-x64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-darwin-x64@npm:1.6.0"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-freebsd-x64@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-freebsd-x64@npm:1.4.0"
+"@rolldown/binding-freebsd-x64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-freebsd-x64@npm:1.6.0"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-arm-gnueabihf@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-linux-arm-gnueabihf@npm:1.4.0"
+"@rolldown/binding-linux-arm-gnueabihf@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-arm-gnueabihf@npm:1.6.0"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-arm64-gnu@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-linux-arm64-gnu@npm:1.4.0"
+"@rolldown/binding-linux-arm64-gnu@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-arm64-gnu@npm:1.6.0"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-arm64-musl@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-linux-arm64-musl@npm:1.4.0"
+"@rolldown/binding-linux-arm64-musl@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-arm64-musl@npm:1.6.0"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-ppc64-gnu@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-linux-ppc64-gnu@npm:1.4.0"
+"@rolldown/binding-linux-ppc64-gnu@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-ppc64-gnu@npm:1.6.0"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-s390x-gnu@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-linux-s390x-gnu@npm:1.4.0"
+"@rolldown/binding-linux-s390x-gnu@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-s390x-gnu@npm:1.6.0"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-x64-gnu@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-linux-x64-gnu@npm:1.4.0"
+"@rolldown/binding-linux-x64-gnu@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-x64-gnu@npm:1.6.0"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rolldown/binding-linux-x64-musl@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-linux-x64-musl@npm:1.4.0"
+"@rolldown/binding-linux-x64-musl@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-linux-x64-musl@npm:1.6.0"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rolldown/binding-openharmony-arm64@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-openharmony-arm64@npm:1.4.0"
+"@rolldown/binding-openharmony-arm64@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-openharmony-arm64@npm:1.6.0"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-wasm32-wasi@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-wasm32-wasi@npm:1.4.0"
+"@rolldown/binding-wasm32-wasi@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-wasm32-wasi@npm:1.6.0"
   dependencies:
-    "@oxc-project/types": "npm:0.161.0"
+    "@oxc-project/types": "npm:0.164.0"
   conditions: cpu=wasm32
   languageName: node
   linkType: hard
 
-"@rolldown/binding-win32-arm64-msvc@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-win32-arm64-msvc@npm:1.4.0"
+"@rolldown/binding-win32-arm64-msvc@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-win32-arm64-msvc@npm:1.6.0"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rolldown/binding-win32-x64-msvc@npm:1.4.0":
-  version: 1.4.0
-  resolution: "@rolldown/binding-win32-x64-msvc@npm:1.4.0"
+"@rolldown/binding-win32-x64-msvc@npm:1.6.0":
+  version: 1.6.0
+  resolution: "@rolldown/binding-win32-x64-msvc@npm:1.6.0"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -612,18 +612,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/adapter-static@npm:^4.0.1":
-  version: 4.0.1
-  resolution: "@sveltejs/adapter-static@npm:4.0.1"
+"@sveltejs/adapter-static@npm:^4.0.2":
+  version: 4.0.2
+  resolution: "@sveltejs/adapter-static@npm:4.0.2"
   peerDependencies:
     "@sveltejs/kit": ^3.0.0-next.0
-  checksum: 10/bad6e6de2ecc5e77e5298013f6601d1fd07f24a3276ee1c1d717d5f0095e6044f3ad6d0a75821269e98a507dc306c742f31a7c9556fb948db1bc050437d2dc9d
+  checksum: 10/41b571cde583de387527d0436964b0a1a148247d8b8fe2d1fe76999f8ed0f98937079a25254e435cbd962fa360f2f8233b1afaedcc1835ac256d9e2c7216cf10
   languageName: node
   linkType: hard
 
-"@sveltejs/kit@npm:^3.5.2":
-  version: 3.5.2
-  resolution: "@sveltejs/kit@npm:3.5.2"
+"@sveltejs/kit@npm:^3.7.0":
+  version: 3.7.0
+  resolution: "@sveltejs/kit@npm:3.7.0"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.31"
     "@rolldown/pluginutils": "npm:^1.0.1"
@@ -647,27 +647,27 @@ __metadata:
       optional: true
   bin:
     svelte-kit: svelte-kit.js
-  checksum: 10/3a45798142d2393fa2c8040916b7a624fef18366525c6608355a1b41c3745d456fcca68e1f0276f591ecbe9b88c0be6ec3c7c0b19e280482bdf889ba6308b8d6
+  checksum: 10/62b79fe7c75c37f5133db7030530c7332ba1f93143e59b81a80086002c2fcb74f6a46baeb7277e2b60fa2b6db9135f1f35794318acd84730ea0b0fc61f9ece6e
   languageName: node
   linkType: hard
 
-"@sveltejs/load-config@npm:^0.2.3":
-  version: 0.2.3
-  resolution: "@sveltejs/load-config@npm:0.2.3"
-  checksum: 10/cafc9bdf01ff68af1dbba16c416f688a855e0090497fb6855925177ae030775a5c0919243ffd6633046bb22f195e3f128a823345929f26acbf10490777caf030
+"@sveltejs/load-config@npm:^0.2.4":
+  version: 0.2.4
+  resolution: "@sveltejs/load-config@npm:0.2.4"
+  checksum: 10/557b08ea993f5f1e0707c431ef252184ab098c1f2bd8faffc3880b3b5b186843b5d67b9735ff5b1d3696daee3fdcd72ebb8ac1dfcec37c1c29aa2a9bd2390d83
   languageName: node
   linkType: hard
 
-"@sveltejs/vite-plugin-svelte@npm:^7.3.3":
-  version: 7.3.3
-  resolution: "@sveltejs/vite-plugin-svelte@npm:7.3.3"
+"@sveltejs/vite-plugin-svelte@npm:^7.4.0":
+  version: 7.4.0
+  resolution: "@sveltejs/vite-plugin-svelte@npm:7.4.0"
   dependencies:
     obug: "npm:^3.0.0"
     vitefu: "npm:^1.1.2"
   peerDependencies:
     svelte: ^5.46.4
     vite: ^8.0.0-beta.7 || ^8.0.0
-  checksum: 10/5736924e0257d1d1dad138cd3534269ebe5fd1de5f9846f4246c84800414b8dd5195858c77cfd3739509b9c0221937b4ef9bd373200ba37f004c1a1c8b5f5dbe
+  checksum: 10/73bf128f059e93de818d50d270ed07734ec40bd90c934f095eac61548bc75a47f120fe6dae99886fed0b33334d57abb68981e2f726efbdae070db2f90933745f
   languageName: node
   linkType: hard
 
@@ -940,13 +940,6 @@ __metadata:
     "@types/d3-transition": "npm:*"
     "@types/d3-zoom": "npm:*"
   checksum: 10/12234aa093c8661546168becdd8956e892b276f525d96f65a7b32fed886fc6a569fe5a1171bff26fef2a5663960635f460c9504a6f2d242ba281a2b6c8c6465c
-  languageName: node
-  linkType: hard
-
-"@types/esrecurse@npm:^4.3.1":
-  version: 4.3.1
-  resolution: "@types/esrecurse@npm:4.3.1"
-  checksum: 10/ada5798554b76ac466e90fff26a769b65f905666f32988dcd1b6cf8288896e0fb53080843fd644bf731d16719a6e09b155d623ce36545b75abdd99bb6dcec114
   languageName: node
   linkType: hard
 
@@ -1268,13 +1261,6 @@ __metadata:
   version: 3.0.0
   resolution: "chownr@npm:3.0.0"
   checksum: 10/b63cb1f73d171d140a2ed8154ee6566c8ab775d3196b0e03a2a94b5f6a0ce7777ee5685ca56849403c8d17bd457a6540672f9a60696a6137c7a409097495b82c
-  languageName: node
-  linkType: hard
-
-"clsx@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "clsx@npm:2.1.1"
-  checksum: 10/cdfb57fa6c7649bbff98d9028c2f0de2f91c86f551179541cf784b1cfdc1562dcb951955f46d54d930a3879931a980e32a46b598acaea274728dbe068deca919
   languageName: node
   linkType: hard
 
@@ -1797,15 +1783,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.5.1":
-  version: 3.5.1
-  resolution: "dompurify@npm:3.5.1"
+"dompurify@npm:^3.5.2":
+  version: 3.5.2
+  resolution: "dompurify@npm:3.5.2"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10/c992394444b553fcfbb85adeca336503d62e822d64c8b5231206367b21cd8c0679fef03fa7dea3e611fb0552ccaf4d7eb3744464107f5394ce42deaa862d4f4f
+  checksum: 10/39e6870d0934bff70f723608ac645d68ab36b62f6b6f7a258c34ef670eab371a15683a63ee066d4bb7d39f74dd605fdd73d1698e3c807ec0c42dcb33765c9c65
   languageName: node
   linkType: hard
 
@@ -2038,15 +2024,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-scope@npm:^9.1.2":
-  version: 9.1.2
-  resolution: "eslint-scope@npm:9.1.2"
+"eslint-scope@npm:^9.1.3":
+  version: 9.1.3
+  resolution: "eslint-scope@npm:9.1.3"
   dependencies:
-    "@types/esrecurse": "npm:^4.3.1"
     "@types/estree": "npm:^1.0.8"
-    esrecurse: "npm:^4.3.0"
     estraverse: "npm:^5.2.0"
-  checksum: 10/d102a22525020be99a6897c0d5570b16a387b251e661ba70cedb4f983536d5acd45b9ea2ee05b63ab04f6c35e4f2ed00a113d1c6fb5f61ff879d92e46d0c2f15
+  checksum: 10/5162abb4756aafe9dabbaa1252fd39a899c21ff7922335773d0109a1850e6c668456e19abd2b213864fe2562272e5b01a955a46d6fa10eac91f6470cff61586f
   languageName: node
   linkType: hard
 
@@ -2071,9 +2055,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:^10.16.0":
-  version: 10.16.0
-  resolution: "eslint@npm:10.16.0"
+"eslint@npm:^10.17.0":
+  version: 10.17.0
+  resolution: "eslint@npm:10.17.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.8.0"
     "@eslint-community/regexpp": "npm:^4.12.2"
@@ -2089,7 +2073,7 @@ __metadata:
     cross-spawn: "npm:^7.0.6"
     debug: "npm:^4.3.2"
     escape-string-regexp: "npm:^4.0.0"
-    eslint-scope: "npm:^9.1.2"
+    eslint-scope: "npm:^9.1.3"
     eslint-visitor-keys: "npm:^5.0.1"
     espree: "npm:^11.2.0"
     esquery: "npm:^1.7.0"
@@ -2112,7 +2096,7 @@ __metadata:
       optional: true
   bin:
     eslint: bin/eslint.js
-  checksum: 10/b7ff67a08189f30b650aca1aa8b39c8a466b502c293fe0e701706963868ab2f393126ab4b948baab7a44c92490a723b3d6227e3f2adb5ba142ce865eb6ee8348
+  checksum: 10/e7774b63342b83e00456eea974b6df450642438301ef67687d061577de04e8ec7b9a3e1f9a16aff04efd7ddfe8ec0eace4146af6258204a53b1a9b04a2755e5a
   languageName: node
   linkType: hard
 
@@ -2686,12 +2670,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"marked@npm:^18.4.1":
-  version: 18.4.1
-  resolution: "marked@npm:18.4.1"
+"marked@npm:^18.4.4":
+  version: 18.4.4
+  resolution: "marked@npm:18.4.4"
   bin:
     marked: bin/marked.js
-  checksum: 10/113abe0ace6a99af57ae7f94735cb26fc9949ecd0b6a202634a8c3c9b454479734640714b9623db6bd010fc676ee14202fbc0c112095c7e3aeb535c2588319a4
+  checksum: 10/82095525de7f9c7f9dd409f810ca28874b244916e19e619f153036a5b026e11da401f77bfdbecf759cfce2b147622802f7c749e5304a72cfe065b09b7e8be15c
   languageName: node
   linkType: hard
 
@@ -3006,14 +2990,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.34":
-  version: 8.5.34
-  resolution: "postcss@npm:8.5.34"
+"postcss@npm:^8.5.35":
+  version: 8.5.35
+  resolution: "postcss@npm:8.5.35"
   dependencies:
     nanoid: "npm:^3.3.20"
     picocolors: "npm:^1.1.1"
-    source-map-js: "npm:^1.2.4"
-  checksum: 10/c482835c943ac8fc1cc983e6901ea3810eca51a6e8f541ca269e1fc572618118b93f5bf3abd1644bd18c29c62ad4187c7699a86e499df40803a6c77a97d9bfe1
+    source-map-js: "npm:^1.3.0"
+  checksum: 10/805eb45fd74ef3382441bf5a527072126178fd3350c512c24da271b72fb29b862e2b96fd58fa06effd6c85726bdc96a2103b8830d4aecad0e9efd3277e18a722
   languageName: node
   linkType: hard
 
@@ -3034,12 +3018,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.10.2":
-  version: 3.10.2
-  resolution: "prettier@npm:3.10.2"
+"prettier@npm:^3.10.3":
+  version: 3.10.3
+  resolution: "prettier@npm:3.10.3"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10/c8fcdb1d94dcbd1c1b5a3b78b4a40ddc7b449b67859210e1b4ee4892bb50d328842f6b917ae63592bb98fb1e53a067ab27eeb77ef740e807546c00508b312111
+  checksum: 10/45b173b97062db81e82d58d46ee6d88c6053d6607973aa22fa86e33e9ec6fcc52fa52bb2314053c9665766df3e58b264945ec095e8325df3e1f26b7a40ff8947
   languageName: node
   linkType: hard
 
@@ -3078,20 +3062,20 @@ __metadata:
   resolution: "represent-frontend@workspace:."
   dependencies:
     "@anarkisti/eslint-config": "npm:^1.1.0"
-    "@sveltejs/adapter-static": "npm:^4.0.1"
-    "@sveltejs/kit": "npm:^3.5.2"
-    "@sveltejs/vite-plugin-svelte": "npm:^7.3.3"
+    "@sveltejs/adapter-static": "npm:^4.0.2"
+    "@sveltejs/kit": "npm:^3.7.0"
+    "@sveltejs/vite-plugin-svelte": "npm:^7.4.0"
     "@types/node": "npm:^26"
-    dompurify: "npm:^3.5.1"
-    eslint: "npm:^10.16.0"
-    marked: "npm:^18.4.1"
+    dompurify: "npm:^3.5.2"
+    eslint: "npm:^10.17.0"
+    marked: "npm:^18.4.4"
     mermaid: "npm:^12.4.1"
-    prettier: "npm:^3.10.2"
+    prettier: "npm:^3.10.3"
     prettier-plugin-svelte: "npm:^4.2.0"
-    svelte: "npm:^5.60.2"
-    svelte-check: "npm:^4.7.9"
+    svelte: "npm:^5.63.0"
+    svelte-check: "npm:^4.8.2"
     typescript: "npm:^6.0.2"
-    vite: "npm:^8.4.2"
+    vite: "npm:^8.4.6"
   languageName: unknown
   linkType: soft
 
@@ -3102,27 +3086,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.4.0":
-  version: 1.4.0
-  resolution: "rolldown@npm:1.4.0"
+"rolldown@npm:~1.6.0":
+  version: 1.6.0
+  resolution: "rolldown@npm:1.6.0"
   dependencies:
-    "@oxc-project/types": "npm:=0.161.0"
-    "@rolldown/binding-android-arm-eabi": "npm:1.4.0"
-    "@rolldown/binding-android-arm64": "npm:1.4.0"
-    "@rolldown/binding-darwin-arm64": "npm:1.4.0"
-    "@rolldown/binding-darwin-x64": "npm:1.4.0"
-    "@rolldown/binding-freebsd-x64": "npm:1.4.0"
-    "@rolldown/binding-linux-arm-gnueabihf": "npm:1.4.0"
-    "@rolldown/binding-linux-arm64-gnu": "npm:1.4.0"
-    "@rolldown/binding-linux-arm64-musl": "npm:1.4.0"
-    "@rolldown/binding-linux-ppc64-gnu": "npm:1.4.0"
-    "@rolldown/binding-linux-s390x-gnu": "npm:1.4.0"
-    "@rolldown/binding-linux-x64-gnu": "npm:1.4.0"
-    "@rolldown/binding-linux-x64-musl": "npm:1.4.0"
-    "@rolldown/binding-openharmony-arm64": "npm:1.4.0"
-    "@rolldown/binding-wasm32-wasi": "npm:1.4.0"
-    "@rolldown/binding-win32-arm64-msvc": "npm:1.4.0"
-    "@rolldown/binding-win32-x64-msvc": "npm:1.4.0"
+    "@oxc-project/types": "npm:=0.164.0"
+    "@rolldown/binding-android-arm-eabi": "npm:1.6.0"
+    "@rolldown/binding-android-arm64": "npm:1.6.0"
+    "@rolldown/binding-darwin-arm64": "npm:1.6.0"
+    "@rolldown/binding-darwin-x64": "npm:1.6.0"
+    "@rolldown/binding-freebsd-x64": "npm:1.6.0"
+    "@rolldown/binding-linux-arm-gnueabihf": "npm:1.6.0"
+    "@rolldown/binding-linux-arm64-gnu": "npm:1.6.0"
+    "@rolldown/binding-linux-arm64-musl": "npm:1.6.0"
+    "@rolldown/binding-linux-ppc64-gnu": "npm:1.6.0"
+    "@rolldown/binding-linux-s390x-gnu": "npm:1.6.0"
+    "@rolldown/binding-linux-x64-gnu": "npm:1.6.0"
+    "@rolldown/binding-linux-x64-musl": "npm:1.6.0"
+    "@rolldown/binding-openharmony-arm64": "npm:1.6.0"
+    "@rolldown/binding-wasm32-wasi": "npm:1.6.0"
+    "@rolldown/binding-win32-arm64-msvc": "npm:1.6.0"
+    "@rolldown/binding-win32-x64-msvc": "npm:1.6.0"
     "@rolldown/pluginutils": "npm:^1.0.0"
   dependenciesMeta:
     "@rolldown/binding-android-arm-eabi":
@@ -3159,7 +3143,7 @@ __metadata:
       optional: true
   bin:
     rolldown: ./bin/cli.mjs
-  checksum: 10/dd69d0ad01b1ec21ae61bb091ef3d017fb77b1aa4055cc93e091b197fa6147fcd9a93bb3346ff3dbf82f87cb8a6b3b13c144aa07d9578d9f019f969fcb2010d0
+  checksum: 10/6daa9679df7b0cf708503d39009b96907423cf08370c9108354a2ae01dd296c2612bc21437be18cad2337814ca11e7acf2e832e059c7c5d1ba0256bf260ad98a
   languageName: node
   linkType: hard
 
@@ -3241,7 +3225,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:^1.2.4":
+"source-map-js@npm:^1.3.0":
   version: 1.3.0
   resolution: "source-map-js@npm:1.3.0"
   checksum: 10/69446094b672c6f6117282462f8b4c97d6cc4a03ef376b14cc1ce7f35e10931bb4cc5e03dffcc6477692653bf88e1597d613bf714683e6815f492ed6aed062f2
@@ -3262,22 +3246,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte-check@npm:^4.7.9":
-  version: 4.7.9
-  resolution: "svelte-check@npm:4.7.9"
+"svelte-check@npm:^4.8.2":
+  version: 4.8.2
+  resolution: "svelte-check@npm:4.8.2"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
-    "@sveltejs/load-config": "npm:^0.2.3"
+    "@sveltejs/load-config": "npm:^0.2.4"
     chokidar: "npm:^4.0.1"
     fdir: "npm:^6.2.0"
     picocolors: "npm:^1.0.0"
     sade: "npm:^1.7.4"
   peerDependencies:
     svelte: ^4.0.0 || ^5.0.0
-    typescript: ^5.0.0 || ^6.0.0
+    typescript: ^5.0.0 || ^6.0.0 || ^7.1.0
   bin:
     svelte-check: bin/svelte-check
-  checksum: 10/20c80350d73b98ef1356ddf1da6f2334cae768b8df389a85009b6c5b2f323f25aaa4418dd2bb346c41a654ed13fb85ea5fe536e14d2912b03aabbd9b80384ded
+  checksum: 10/d179626f49587e14a1736c15074bef1364a849186a85cf2213804e399a98981e5d3db237d345291333c19d7c9fe2916b9b1d9e971049d651895458058e49b4b9
   languageName: node
   linkType: hard
 
@@ -3301,9 +3285,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte@npm:^5.60.2":
-  version: 5.60.2
-  resolution: "svelte@npm:5.60.2"
+"svelte@npm:^5.63.0":
+  version: 5.63.0
+  resolution: "svelte@npm:5.63.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -3312,7 +3296,6 @@ __metadata:
     acorn: "npm:^8.18.0"
     aria-query: "npm:5.3.1"
     axobject-query: "npm:^4.1.0"
-    clsx: "npm:^2.1.1"
     devalue: "npm:^6.0.4"
     esm-env: "npm:^1.2.1"
     esrap: "npm:^2.4.2"
@@ -3320,7 +3303,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10/41d58adb96c13b6c33adb30ad933de74e18e4a23eef143659442924f50d24effabe837cda1696c2a1c89a98e762de1dcd64704f69d6a1808a20c65c25bb7bd8e
+  checksum: 10/4188d0b6ad4fc6d306d5bb6a489ca27edc95e68260e92509418598085312fd321a43c321807b66c0f9920f4e2e61e840094e23b4500e839dfd1ec80b516db854
   languageName: node
   linkType: hard
 
@@ -3458,16 +3441,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.4.2":
-  version: 8.4.2
-  resolution: "vite@npm:8.4.2"
+"vite@npm:^8.4.6":
+  version: 8.4.6
+  resolution: "vite@npm:8.4.6"
   dependencies:
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.34"
-    rolldown: "npm:~1.4.0"
+    postcss: "npm:^8.5.35"
+    rolldown: "npm:~1.6.0"
     tinyglobby: "npm:^0.2.17"
   peerDependencies:
     "@types/node": ^20.19.0 || >=22.12.0
@@ -3514,7 +3497,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10/89215daa4890f84b1050ad655b563e80c1aab0f04754531fe6ef251bfc9fec90b4693a1279882db120168118977d336ded2728fbd1f1aa6e62d98c0e5cccd9a9
+  checksum: 10/4be16e24ff610a6a3092706c8e809d4b7b58a7953f4fc89af70fac6c6645575e4117fd7e9a30abe17155a0cd70c33eeb16a57baac6fa8c95ada2171c943dc5cf
   languageName: node
   linkType: hard
 
